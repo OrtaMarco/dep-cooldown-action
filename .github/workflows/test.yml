@@ -12,7 +12,7 @@ jobs:
   clean-lockfile-passes:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@v7
       - id: audit
         uses: ./
         with:
@@ -25,7 +25,7 @@ jobs:
     # A threshold of 100 years makes every real release "too new", deterministically.
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@v7
       - id: audit
         uses: ./
         continue-on-error: true
@@ -41,7 +41,7 @@ jobs:
   ignore-accepts-exception:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@v7
       - id: audit
         uses: ./
         with:
@@ -57,7 +57,7 @@ jobs:
   rejects-latest:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@v7
       - id: audit
         uses: ./
         continue-on-error: true
